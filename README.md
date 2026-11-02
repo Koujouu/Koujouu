@@ -1,13 +1,28 @@
 <p align="center">
-  <a href="https://postimg.cc/xk45hRDW"><img src="https://i.postimg.cc/FR96fWPs/image.png" alt="image.png" /></a>
+  
+<a href="https://postimg.cc/gwx35Hjn" target="_blank">
+  <img src="https://i.postimg.cc/KYNQ19yr/tumblr-3ffe92c18d796173512fd88f7ffc7dd6-0db96701-2048.png" width="100%">
+</a>
+
+</a>
+
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Libertinus+Serif&size=25&duration=2000&pause=800&color=7B3030&center=true&vCenter=true&multiline=true&repeat=true&width=444&height=180&separator=%3C&lines=%22I+don%E2%80%99t+need+a+friend+%3Cwho+changes+when+I+change%3Cand+who+nods+when+I+nod;%3C+my+shadow+does+that+much+better.%22" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=5003&pause=1000&color=A18416&width=435&lines=Somewhere%2C+sometime%2C+I+want+to+meet+you" alt="Typing SVG" /></a>
+  </p>
+
+  <p align=left">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=A18416&width=435&lines=I+want+to+take+off+my+jacket" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
+  
+<p align="right">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=A18416&width=435&lines=So+we+could+love+each+other+mutually" alt="Typing SVG" /></a>
+</p>
 
-<img width="735" height="339" alt="image" src="https://github.com/user-attachments/assets/bd902854-81a0-4843-8a3b-1cd5edc6a72e" />
+<p align="center">
+<img width="1199" height="681" alt="image" src="https://github.com/user-attachments/assets/91c9c0b3-03d4-4feb-9a25-d82342c673ac" />
 
 </p>
